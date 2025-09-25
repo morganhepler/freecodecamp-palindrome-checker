@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+  }
+  
+  body {
+    background-color: #fffdf5;
+    color: #333333;
+    text-align: center;
+  }
+  
+  #question {
+    margin: 50px auto;
+    font-size: 36px;
+    width: 400px;
+  }
+  
+  #main-input {
+    background-color: #95b1ee;
+    width: 400px;
+    border-radius: 20px;
+    padding: 25px;
+    margin: auto;
+    color: #fcfcfc;
+    box-shadow: 7px 7px 0px #364cb4;
+  }
+  
+  #prompt {
+    padding-bottom: 20px;
+  }
+  
+  #text-input {
+    border: none;
+    border-bottom: 2px solid #364cb4;
+    width: 200px;
+    height: 30px;
+    margin-right: 10px;
+    text-align: center;
+    background-color: #95b1ee;
+    color: #fcfcfc;
+    font-size: 18px;
+  }
+  
+  #text-input:focus {
+    outline: 2px solid #364cb4;
+    border-radius: 5px
+  }
+  
+  #check-btn {
+    background-color: #fcfcfc;
+    box-shadow: 1px 2px 5px #364cb4;
+    color: #364cb4;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 18px;
+  }
+  
+  #check-btn:hover {
+    cursor: pointer;
+    background-color: #e7f1ab;
+  }
+  
+  #result {
+    padding-top: 20px;
+    font-weight: bold;
+    font-family: arial;
+  }
+  
+  #hint {
+    background-color: #d0d9f5;
+    color: #364cb4;
+    width: 400px;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px auto;
+    box-shadow: 7px 7px 0px #95b1ee;
+  }
+  
+  .italicize {
+    font-style: italic;
+  }
+  
